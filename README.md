@@ -23,15 +23,6 @@ This project demonstrates Chrome extension development with **Manifest V3**, **J
 
 ---
 
-## 📂 Project Structure
-Youtube-time-saver/
-│── icons/             # Extension icons (16x16, 48x48, 128x128)
-│── manifest.json      # Extension manifest (config)
-│── content.js         # Core script (runs on YouTube pages)
-│── popup.html         # Popup interface
-│── popup.js           # Popup logic
-│── style.css          # Popup styles
-
 
 ---
 
@@ -41,11 +32,6 @@ Youtube-time-saver/
 3. Enable **Developer Mode** (top-right corner).  
 4. Click on **Load Unpacked** and select the `Youtube-time-saver` folder.  
 5. The extension will now appear in your Chrome extensions bar 🎉.  
-
----
-
-## 📸 Screenshots
-(Add screenshots here once you capture them)
 
 ---
 
